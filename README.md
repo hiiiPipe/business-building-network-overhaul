@@ -49,8 +49,8 @@ Implementation of a segmented network with VLANs, Wi-Fi network and VoIP telepho
 
 
 ## 📸 Screenshots
-![UniFi Controller Dashboard](screenshots/unifi-dashboard.png)
-![Patch Panel Organization](screenshots/patch-panel.jpg)
+![UniFi Controller Dashboard](screenshots/dashboard.png)
+![Patch Panel Organization](screenshots/building1-patchpanel.jpg)
 
 ## 🔗 Useful Links
 - [Ubiquiti UniFi Documentation](https://help.ui.com/)
