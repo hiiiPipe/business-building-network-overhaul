@@ -129,3 +129,22 @@ Internet Loss: Users thought the Internet "went down."
 Changing DNS addresses: Set up local DNS servers (eg 192.168.5.1) on all static devices.
 
 User Education: Showed instructions for DHCP configuration instead of manual settings.
+
+### 🚀 How to run locally
+
+Requirements: Python 3 and Git.
+
+```
+git clone https://github.com/hiiiPipe/business-building-network-overhaul.git
+cd business-building-network-overhaul
+python -m pip install -r requirements.txt
+mkdocs serve
+```
+
+Open http://127.0.0.1:8000 in your browser. The site reloads automatically when you save a file in `docs/`.
+
+To build the site and check for errors:
+
+```
+mkdocs build --strict
+```
