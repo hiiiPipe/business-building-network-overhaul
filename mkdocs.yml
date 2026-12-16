@@ -1,0 +1,26 @@
+site_name: Business Building Network Overhaul
+site_description: Segmented network with VLANs, Wi-Fi and VoIP in a hospital environment
+site_author: Pero Živković
+site_url: https://hiiipipe.github.io/business-building-network-overhaul/
+repo_url: https://github.com/hiiiPipe/business-building-network-overhaul
+
+theme:
+  name: material
+  palette:
+    primary: indigo
+  features:
+    - navigation.sections
+    - search.highlight
+
+nav:
+  - Home: index.md
+  - Topology and VLANs: topology.md
+  - Wi-Fi, VoIP and cabling: wifi-voip.md
+  - Problems and solutions: problems.md
+  - Monitoring and configuration: monitoring.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true

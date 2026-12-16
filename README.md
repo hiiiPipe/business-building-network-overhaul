@@ -10,7 +10,7 @@ Implementation of a segmented network with VLANs, Wi-Fi network and VoIP telepho
 
 ## 📊 Network Topology
 ![Network Topology](/diagrams/network-topology.png)
-*(Made in [draw.io](https://draw.io) – [source file](/diagrams/network-topology.drawio))*
+*(Made in [draw.io](https://draw.io) – [source file](docs/images/diagrams/network-topology.png))*
 
 ## 🚀 Key Features
 1. **VLAN Segmentation**:
@@ -49,8 +49,8 @@ Implementation of a segmented network with VLANs, Wi-Fi network and VoIP telepho
 
 
 ## 📸 Screenshots
-![UniFi Controller Dashboard](screenshots/dashboard.png)
-![Patch Panel Organization](screenshots/building1-patchpanel.jpg)
+![UniFi Controller Dashboard](docs/images/screenshots/dashboard.png)
+![Patch Panel Organization](docs/images/screenshots/building1-patchpanel.jpg)
 
 ## 🔗 Useful Links
 - [Ubiquiti UniFi Documentation](https://help.ui.com/)
