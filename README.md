@@ -1,5 +1,7 @@
 # Business Building Network Overhaul
 
+📖 **Documentation website:** https://hiiipipe.github.io/business-building-network-overhaul/
+
 ## 📝 Project Description
 Implementation of a segmented network with VLANs, Wi-Fi network and VoIP telephony in a hospital environment.
 
@@ -9,8 +11,8 @@ Implementation of a segmented network with VLANs, Wi-Fi network and VoIP telepho
 - **Protocols**: DHCP, Static IP, VoIP (SIP).
 
 ## 📊 Network Topology
-![Network Topology](/diagrams/network-topology.png)
-*(Made in [draw.io](https://draw.io) – [source file](docs/images/diagrams/network-topology.png))*
+![Network Topology](docs/images/diagrams/network-topology.png)
+*(Made in [draw.io](https://draw.io) – [source file](docs/images/diagrams/network-topology.drawio))*
 
 ## 🚀 Key Features
 1. **VLAN Segmentation**:
